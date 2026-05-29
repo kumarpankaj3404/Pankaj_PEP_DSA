@@ -28,7 +28,7 @@ When you choose to settle, we split `Balance HashMap` into two `Priority Queues`
 
 The settlement step works like this:
 
-1. Take the top from `Take` (+ve balance) queue and from `Give` also.
+1. Take the top from `Take` (+ve balance) queue and from `Give`(-ve balance) queue.
 2. Find the smaller amount between what one owes and what the other is owed.
 3. Transfer that amount.
 4. Update both balances.
